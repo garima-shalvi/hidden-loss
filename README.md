@@ -1,8 +1,22 @@
 # Hidden Loss
 
+![Two simulated brains that both score 12 out of 12, although one has lost 45% of its connections](cover.png)
+
+**[Live demo](https://garima-shalvi.github.io/hidden-loss/)** · **[Paper](paper.pdf)** · **[Video](https://youtu.be/k3_UO3vXzs4)**
+
 A person can get full marks on a memory test while their brain is already damaged. This project uses simulated brains to find out which kind of memory test notices sooner. Made for NeuroQuest 2026.
 
-Open `index.html` in a browser. It needs no server or install, and the simulation runs live.
+Open the live demo, or open `index.html` in a browser. It needs no server or install, and the simulation runs live.
+
+## Try it
+
+**Guess which brain is damaged.** Both get every answer right, but the damaged one takes longer.
+
+![The game after the speed test, with taller bars for the damaged brain](speed_test.png)
+
+**Test your own memory.** A one-minute word version, for demonstration only.
+
+![A look-alike question from the word test, where two words fit the same letters](word_test.png)
 
 ## Result
 
